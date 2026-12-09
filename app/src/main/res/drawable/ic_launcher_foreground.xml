@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A portal: a purple ring around a bar chart. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M54,30a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z"
+        android:strokeColor="#C678DD"
+        android:strokeWidth="5" />
+    <path android:fillColor="#E6E9F0" android:pathData="M43,58h5v10h-5z" />
+    <path android:fillColor="#E6E9F0" android:pathData="M51.5,48h5v20h-5z" />
+    <path android:fillColor="#E6E9F0" android:pathData="M60,53h5v15h-5z" />
+</vector>

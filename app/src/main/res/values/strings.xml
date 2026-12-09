@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">zk.money Portals</string>
+    <string name="widget_name">zk.money portals</string>
+    <string name="widget_description">AZTEC price, and the balance and 24h flows of each zk.money portal, from public APIs</string>
+    <string name="help">This app is a home-screen widget. It shows the AZTEC price, market cap, and FDV, and the balance of each zk.money portal on Ethereum: V6 above the line, V5 below.\n\nThe 24h row shows the deposits and withdrawals of the last 24 hours and their net flow. A portal row shows its own net flow when it had a deposit or a withdrawal. Moves from V5 to V6 through the migration executor do not count.\n\nThe phone reads public APIs directly: an Ethereum node (PublicNode, then 1rpc.io, then Blockscout), Blockscout for the transfers, and CoinGecko (then DexScreener). There is no server, account, or key, and the app collects no data.\n\nThe widget refreshes about every 30 minutes when the phone has a network. Tap ↻ on the widget to refresh it at once. The status shows "refreshing" until the new values arrive. A value in grey is from an earlier refresh, because the last read of it failed.\n\nTo add the widget, long-press the home screen, tap Widgets, and pick zk.money portals.</string>
+    <string name="preview_market">AZTEC price · MC · FDV</string>
+    <string name="preview_portals">Portal TVL · 24h flows · V6 portals · V5 portals</string>
+    <string name="pin">Add widget to home screen</string>
+    <string name="refresh">Refresh now</string>
+    <string name="refresh_asked">A refresh will run as soon as the phone has a network.</string>
+</resources>

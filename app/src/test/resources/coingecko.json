@@ -1,0 +1,16 @@
+{
+ "id": "aztec",
+ "symbol": "aztec",
+ "market_data": {
+  "current_price": {
+   "usd": 0.00955513
+  },
+  "market_cap": {
+   "usd": 38324632
+  },
+  "fully_diluted_valuation": {
+   "usd": 98895615
+  },
+  "last_updated": "2026-12-08T05:08:45.000Z"
+ }
+}

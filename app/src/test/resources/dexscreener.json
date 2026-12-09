@@ -1,0 +1,25 @@
+[
+ {
+  "chainId": "ethereum",
+  "dexId": "uniswap",
+  "pairAddress": "0xce2899b16743cfd5a954d8122d5e07f410305b1aebee39fd73d9f3b9ebf10c2f",
+  "baseToken": {
+   "address": "0xA27EC0006e59f245217Ff08CD52A7E8b169E62D2",
+   "name": "AZTEC",
+   "symbol": "AZTEC"
+  },
+  "quoteToken": {
+   "address": "0x0000000000000000000000000000000000000000",
+   "name": "Ether",
+   "symbol": "ETH"
+  },
+  "priceUsd": "0.009522",
+  "liquidity": {
+   "base": 418632072,
+   "quote": 2761.5123,
+   "usd": 7973038.41
+  },
+  "fdv": 98560231,
+  "marketCap": 38186421
+ }
+]
