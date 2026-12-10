@@ -11,6 +11,17 @@ The widget has no backend. Your phone reads free public APIs directly. It needs 
 
 It works on Android 8.0 or later, with any launcher that supports widgets.
 
+<p>
+  <img src="docs/widget.png" alt="The widget: AZTEC price, market cap, and FDV, the portal TVL, 24h flows, and the balance of each V6 and V5 portal" width="480">
+</p>
+
+<p>
+  <img src="docs/home-screen.png" alt="The widget on an Android home screen" width="240">
+  <img src="docs/app.png" alt="The app's help screen, with buttons to add the widget and to refresh it" width="240">
+</p>
+
+The screenshots come from an Android emulator on 10 December 2026.
+
 ## Install on your phone
 
 You do not need a computer for these steps.
